@@ -1,0 +1,12 @@
+/.gradle
+/build
+/*/build
+app_vr/src/main/assets/components/jre
+/app_vr/src/main/assets/components/jre-new/
+/app_vr/src/main/assets/components/jre-21/
+local.properties
+.idea/
+app_vr/.cxx/
+.vs/
+/curseforge_key.txt
+/app_vr/libs/ltw-release.aar
