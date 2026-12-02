@@ -25,7 +25,7 @@ import java.util.Map;
 
 import git.artdeell.mojo.vulkan.DriverManager;
 import git.artdeell.mojo.vulkan.driver.Driver;
-import git.artdeell.mojoexec.VrExec;
+import git.artdeell.mojoexec.MojoExec;
 
 /*
  How to add an extra renderer (guide 2026 mediafire works):
@@ -87,7 +87,7 @@ public class GameRenderer {
      */
     public static void setRendererLibraryPath(String mainPath, String additionalPath) {
         if (additionalPath != null) mainPath = additionalPath + ":" + mainPath;
-        VrExec.setNativeLibraryDir(mainPath);
+        MojoExec.setNativeLibraryDir(mainPath);
     }
 
 
@@ -168,6 +168,6 @@ public class GameRenderer {
 
         Driver driver = DriverManager.getPreferredDriver();
         File root = DriverManager.getDriverRoot(driver);
-        VrExec.configureCustomVulkanDriver(driver.getMainLibrary(), root == null ? null : root.getAbsolutePath());
+        MojoExec.configureCustomVulkanDriver(driver.getMainLibrary(), root == null ? null : root.getAbsolutePath());
     }
 }

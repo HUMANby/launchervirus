@@ -14,7 +14,7 @@ import java.io.File;
 import java.util.Map;
 
 import git.artdeell.mojo.R;
-import git.artdeell.mojoexec.VrExec;
+import git.artdeell.mojoexec.MojoExec;
 
 /**
  * Base GLES RenderSpec. Represents a desktop OpenGL wrapper running on-top of {@link GLESProvider}
@@ -36,7 +36,7 @@ public abstract class GLESRenderSpec implements RenderSpec {
         envMap.put("LIBGL_NOERROR", "1");
     }
     public boolean setupRenderer() {
-        return VrExec.prepareEgl(library(), nsBypass, true, glesVersion());
+        return MojoExec.prepareEgl(library(), nsBypass, true, glesVersion());
     }
 
     public static class LTWRenderSpec extends GLESRenderSpec {

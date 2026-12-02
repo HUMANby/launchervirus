@@ -8,10 +8,10 @@ import android.view.Surface;
 import git.artdeell.mojo.game.GameView;
 import git.artdeell.mojo.game.platform.Platform;
 
-import git.vr.sdl.SDL;
-import git.vr.sdl.SDLActivity;
-import git.vr.sdl.SDLControllerManager;
-import git.vr.sdl.SDLInputConnection;
+import git.mojo.sdl.SDL;
+import git.mojo.sdl.SDLActivity;
+import git.mojo.sdl.SDLControllerManager;
+import git.mojo.sdl.SDLInputConnection;
 
 /**
  * SDL3 Platform implementation

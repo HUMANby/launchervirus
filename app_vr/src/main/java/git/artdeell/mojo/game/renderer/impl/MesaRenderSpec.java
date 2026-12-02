@@ -15,7 +15,7 @@ import java.io.File;
 import java.util.Map;
 
 import git.artdeell.mojo.R;
-import git.artdeell.mojoexec.VrExec;
+import git.artdeell.mojoexec.MojoExec;
 
 /**
  * Mesa3D RenderSpec. Provides desktop Mesa, zink & freedreno
@@ -43,7 +43,7 @@ public class MesaRenderSpec implements RenderSpec {
         return Renderers.MESA_RENDERER;
     }
     public boolean setupRenderer() {
-        return VrExec.prepareEgl(library(), true, false, 3);
+        return MojoExec.prepareEgl(library(), true, false, 3);
     }
 
     public static class ZinkRenderSpec extends MesaRenderSpec {
@@ -66,7 +66,7 @@ public class MesaRenderSpec implements RenderSpec {
             super.setupEnvironment(context, envMap);
         }
         public boolean setupRenderer() {
-            VrExec.preloadVulkan();
+            MojoExec.preloadVulkan();
             return super.setupRenderer();
         }
         public boolean compatibleDevice(Context context) {
@@ -130,7 +130,7 @@ public class MesaRenderSpec implements RenderSpec {
         }
         public boolean setupRenderer() {
             if(provider == null) return false;
-            return VrExec.prepareEgl(provider.resolveAbsolutePath(library()), true, false, 0);
+            return MojoExec.prepareEgl(provider.resolveAbsolutePath(library()), true, false, 0);
         }
     }
     public static class LegacyZinkRenderSpec extends ExtMesaRenderSpec {
@@ -153,7 +153,7 @@ public class MesaRenderSpec implements RenderSpec {
             envMap.put("MESA_LOADER_DRIVER_OVERRIDE", "zink");
         }
         public boolean setupRenderer() {
-            VrExec.preloadVulkan();
+            MojoExec.preloadVulkan();
             return super.setupRenderer();
         }
         public boolean compatibleDevice(Context context) {

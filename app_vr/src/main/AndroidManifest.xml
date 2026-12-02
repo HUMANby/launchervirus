@@ -141,10 +141,10 @@
         </service>
     </application>
     <queries>
-        <package android:name="git.vr.ffmpeg"/>
-        <package android:name="git.vr.angle"/>
-        <package android:name="git.vr.zink"/>
-        <package android:name="git.vr.mesa"/>
+        <package android:name="git.mojo.ffmpeg"/>
+        <package android:name="git.mojo.angle"/>
+        <package android:name="git.mojo.zink"/>
+        <package android:name="git.mojo.mesa"/>
         <package android:name="git.artdeell.mojo"/>
         <package android:name="git.artdeell.mojo.debug"/>
         <package android:name="git.artdeell.mojo.pub"/>

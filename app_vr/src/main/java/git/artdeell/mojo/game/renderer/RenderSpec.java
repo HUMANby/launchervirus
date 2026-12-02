@@ -61,7 +61,7 @@ public interface RenderSpec {
     void setupEnvironment(Context context, Map<String, String> envMap);
 
     /**
-     * Setup this renderer in VrExec. Prefer using {@link GameRenderer#maybeSetupRenderer()}
+     * Setup this renderer in MojoExec. Prefer using {@link GameRenderer#maybeSetupRenderer()}
      *
      * @return whether the setup was successful
      */

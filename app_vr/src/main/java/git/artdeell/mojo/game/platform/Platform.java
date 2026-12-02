@@ -35,8 +35,8 @@ import java.util.List;
 import fr.spse.gamepad_remapper.RemapperManager;
 import fr.spse.gamepad_remapper.RemapperView;
 import git.artdeell.dnbootstrap.glfw.GLFW;
-import git.vr.sdl.SDLActivity;
-import git.vr.sdl.SDLControllerManager;
+import git.mojo.sdl.SDLActivity;
+import git.mojo.sdl.SDLControllerManager;
 
 /**
  * Launcher Platform frontend used to manage different window system & input implementations. Currently supports SDL&GLFW

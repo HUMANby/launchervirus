@@ -5,7 +5,7 @@ import android.view.MotionEvent;
 
 import git.artdeell.mojo.game.platform.input.PlatformGamepad;
 
-import git.vr.sdl.SDLControllerManager;
+import git.mojo.sdl.SDLControllerManager;
 
 
 /**

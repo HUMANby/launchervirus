@@ -37,7 +37,7 @@ import git.artdeell.mojo.game.render.TextureViewSurfaceProvider;
 import git.artdeell.mojo.utils.MCOptionUtils;
 
 import git.artdeell.mojo.R;
-import git.artdeell.mojoexec.VrExec;
+import git.artdeell.mojoexec.MojoExec;
 
 import static git.artdeell.mojo.game.platform.Platform.PLATFORM;
 
@@ -283,7 +283,7 @@ public class GameView extends FrameLayout implements PlatformGrabListener, Surfa
             return;
         }
         windowRate = mSurface.getDisplay().getRefreshRate();
-        VrExec.setDisplayParams(windowWidth, windowHeight, windowRate);
+        MojoExec.setDisplayParams(windowWidth, windowHeight, windowRate);
         mSurfaceProvider.updateSize();
     }
 
